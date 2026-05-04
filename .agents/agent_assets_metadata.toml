@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "hIKm6Nm3I85osHl_-Edll"
+uri = "file://src/assets/hero.png"
+type = "image"
+title = "Indian boutique interior with embroidery"
+
+[[generated]]
+id = "diLpAHW97Gp4CeIwvXX06"
+uri = "file://src/assets/about.png"
+type = "image"
+title = "Master karigar hand embroidery work"
+
+[[generated]]
+id = "tE_vl3uxjnccLAtoRge4H"
+uri = "file://src/assets/service-embroidery.png"
+type = "image"
+title = "Computer embroidery machine at work"
+
+[[generated]]
+id = "_j27flbFkL5HbH7hS0piP"
+uri = "file://src/assets/service-blouse.png"
+type = "image"
+title = "Custom blouse stitching details"
+
+[[generated]]
+id = "va8HH4APCRwlMuefuAYKE"
+uri = "file://src/assets/service-designer.png"
+type = "image"
+title = "Designer ethnic wear lehenga"
+
+[[generated]]
+id = "dE4_j8AXHo3sMP-gCGuNH"
+uri = "file://src/assets/service-alterations.png"
+type = "image"
+title = "Tailoring alterations and finishing"
+
+[[generated]]
+id = "JUFtUdzdLr2T8jSCzqk-N"
+uri = "file://attached_assets/hero.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "F4NrK2iXa8RnPV7FJ2-p6"
+uri = "file://attached_assets/about.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "MDl3rdOjVonbHlfP7E2dp"
+uri = "file://attached_assets/embroidery.png"
+type = "image"
+title = "generated_image"
